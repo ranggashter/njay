@@ -1,0 +1,28 @@
+# Checklist Ujian PPDB Online
+
+- [x] PHP Native tanpa framework terlarang
+- [x] MySQL database `db_ppdb`
+- [x] Table `pendaftaran`
+- [x] PDO prepared statement
+- [x] Landing page
+- [x] Navbar, hero, program keahlian, alur, dan footer
+- [x] Formulir seluruh field wajib
+- [x] Validasi JavaScript client-side
+- [x] Validasi PHP server-side
+- [x] Kelompok field identitas, kelahiran, sekolah, dan kontak
+- [x] onclick melalui `addEventListener`
+- [x] onchange melalui `addEventListener`
+- [x] oninput melalui `addEventListener`
+- [x] onsubmit melalui `addEventListener`
+- [x] onkeyup melalui `addEventListener`
+- [x] Bootstrap Modal konfirmasi
+- [x] Post/Redirect/Get
+- [x] Session ID pendaftaran
+- [x] Duplikat NISN
+- [x] Halaman hasil database-backed
+- [x] Output `htmlspecialchars`
+- [x] Dokumentasi instalasi
+- [x] UML Use Case
+- [x] Activity Diagram
+- [x] Flowchart
+- [ ] Screenshot browser aktual disimpan saat presentasi
